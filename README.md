@@ -56,3 +56,5 @@ python3 -m unittest discover -s tests -v
 The test suite runs offline on a small invented year of chats.
 
 MIT licensed. Copyright (c) 2026 Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
